@@ -19,18 +19,18 @@
       "iconURL": "https://raw.githubusercontent.com/ifeelok/zve10-studio-releases/refs/heads/main/icon.png",
       "tintColor": "#FF9F0A",
       "screenshotURLs": [],
-      "version": "0.1.33",
-      "versionDate": "2026-11-27",
-      "versionDescription": "0.1.33 预发布版",
+      "version": "0.1.35",
+      "versionDate": "2026-12-10",
+      "versionDescription": "0.1.35 预发布版",
       "downloadURL": "https://github.com/ifeelok/zve10-studio-releases/releases/latest/download/ZVStudio-unsigned.ipa",
-      "size": 8900708,
+      "size": 9034364,
       "versions": [
         {
-          "version": "0.1.33",
-          "date": "2026-11-27",
-          "downloadURL": "https://github.com/ifeelok/zve10-studio-releases/releases/download/v0.1.33/ZVStudio-unsigned.ipa",
-          "size": 8900708,
-          "localizedDescription": "0.1.33 预发布版"
+          "version": "0.1.35",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/ifeelok/zve10-studio-releases/releases/download/v0.1.35/ZVStudio-unsigned.ipa",
+          "size": 9034364,
+          "localizedDescription": "0.1.35 预发布版"
         }
       ]
     }
