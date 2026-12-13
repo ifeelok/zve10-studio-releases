@@ -40,17 +40,22 @@ ZV Studio 专门为初代 ZV-E10 重写了连接、浏览和传输链路，目�
 
 ## 界面预览
 
-> 以下为设计稿渲染，部分缩略图为占位示意。
+> 真机截图；「首页 / 相机照片 / 遥控拍摄」为未连接或演示数据状态，仅展示界面结构。
 
-| 连接相机 | 照片时间轴 |
+| 连接相机 | 首页 |
 | --- | --- |
-| <img src="docs/screenshots/01-connect.png" width="260" alt="连接相机"> | <img src="docs/screenshots/02-timeline.png" width="260" alt="照片时间轴"> |
-| 扫码或手动连热点，选模式后进入 | 整卡按天分组，滚到哪加载到哪 |
+| <img src="docs/screenshots/01-connect.png" width="260" alt="连接相机"> | <img src="docs/screenshots/02-home.png" width="260" alt="首页"> |
+| 扫码或手动连热点，选模式后进入 | 照片、遥控、模板、队列入口 |
 
-| 传输队列 | 滤镜编辑器 |
+| 相机照片 | 遥控拍摄 |
 | --- | --- |
-| <img src="docs/screenshots/03-queue.png" width="260" alt="传输队列"> | <img src="docs/screenshots/04-filter.png" width="260" alt="滤镜编辑器"> |
-| 断点续传、暂停 / 重试、速度与剩余时间 | 内置滤镜与 LUT，强度、裁剪、边框 |
+| <img src="docs/screenshots/03-timeline.png" width="260" alt="相机照片"> | <img src="docs/screenshots/04-remote.png" width="260" alt="遥控拍摄"> |
+| 按天分组，滚到哪加载到哪 | 实时取景、参数与快门（未连接态） |
+
+<div align="center">
+  <img src="docs/screenshots/05-filter.png" width="300" alt="滤镜编辑器"><br>
+  <sub>滤镜编辑器：内置滤镜与 LUT，强度、裁剪、边框</sub>
+</div>
 
 ## 安装
 
