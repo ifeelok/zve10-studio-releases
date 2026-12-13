@@ -52,11 +52,6 @@ ZV Studio 专门为初代 ZV-E10 重写了连接、浏览和传输链路，目�
 | <img src="docs/screenshots/03-timeline.png" width="260" alt="相机照片"> | <img src="docs/screenshots/04-remote.png" width="260" alt="遥控拍摄"> |
 | 按天分组，滚到哪加载到哪 | 实时取景、参数与快门（未连接态） |
 
-<div align="center">
-  <img src="docs/screenshots/05-filter.png" width="300" alt="滤镜编辑器"><br>
-  <sub>滤镜编辑器：内置滤镜与 LUT，强度、裁剪、边框</sub>
-</div>
-
 ## 安装
 
 ### 推荐：LiveContainer
